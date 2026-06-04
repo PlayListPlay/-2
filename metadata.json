@@ -1,0 +1,6 @@
+{
+  "name": "Canteen Menu Online / Асхана Мәзірі",
+  "description": "Онлайн-меню для столовой с расчетом стоимости обеда и выбором блюд дня на русском и казахском языках. Асхананың күнделікті мәзірі, түскі ас құнын есептеу және тағам таңдау жүйесі.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
